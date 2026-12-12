@@ -1,0 +1,8 @@
+name: "ShKeep"
+repo: https://github.com/MrCaste/ShKeep
+description: "Gestor de contraseñas por consola: guarda entradas con título, usuario, contraseña y descripción. Útil tanto para tus credenciales del día a día como para organizar de forma ordenada las credenciales obtenidas durante un pentest."
+category: other
+tags: [bash, passwords, credenciales]
+author: MrCaste
+logo: https://raw.githubusercontent.com/MrCaste/ShKeep/main/docs/assets/shkeep-logo.png
+added: 2026-12-12
